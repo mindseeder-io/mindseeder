@@ -37,7 +37,7 @@
   --display-weight: 500; --display-tracking: -0.028em; --display-tracking-xl: -0.036em; --display-stretch: 96%;
 }
 :lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
-.nav__logo img { display: block; height: 34px; width: auto; }
+.nav__logo img { display: block; height: 40px; width: auto; image-rendering: pixelated; }
 @media (max-width: 639px) { .nav__actions [data-lang-switch] { display: none; } .nav__actions .btn { padding-inline: 14px; } }
 /* a reading page: one column, normal flow (not the landing's screen-per-section frame) */
 main.guide { padding: calc(var(--nav) + 64px) 0 96px; }
@@ -75,7 +75,7 @@ footer.guide-foot a { color: inherit; }
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">{{skip}}</a>
-    <a class="nav__logo" href="{{home_href}}"><img src="{{root}}img/logo-384.webp" srcset="{{root}}img/logo-384.webp 1x, {{root}}img/logo-768.webp 2x" width="82" height="34" alt="{{logo_alt}}"></a>
+    <a class="nav__logo" href="{{home_href}}"><img src="{{root}}img/logo-header.svg" width="140" height="40" alt="{{logo_alt}}"></a>
     <nav class="nav__links" aria-label="{{nav_aria}}">
       <div class="nav__item"><a class="nav__link" href="{{home_href}}">{{back}}</a></div>
     </nav>
