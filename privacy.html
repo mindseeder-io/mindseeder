@@ -131,130 +131,150 @@
         const content = {
             en: {
                 title: "Privacy Policy",
-                effective: "Effective date: 2026-03-09",
+                effective: "Effective date: 2026-12-05 (previous version: 2026-03-09)",
                 backLink: "← Back to Home",
                 termsLink: "Terms & Conditions",
                 body: `
-                    <p>This Privacy Policy applies to the <strong>mindseeder</strong> web application and any associated mobile applications (collectively referred to as the "Service"), operated by <strong>Hyoweon Kim</strong> ("Service Provider") as a commercial service. By using the Service, you agree to the collection and use of information as described in this policy.</p>
+                    <p>This Privacy Policy explains how <strong>mindseeder</strong> (the web app at app.mindseeder.io and its website, together the "Service") handles personal information. The Service is operated by <strong>Hyoweon Kim</strong> ("we"). The Service is currently a free beta.</p>
 
-                    <h2>1. Information We Collect</h2>
-                    <p>We collect the following categories of information:</p>
+                    <h2>1. Information We Process</h2>
                     <ul>
-                        <li><strong>Account data:</strong> Email address provided during registration.</li>
-                        <li><strong>User content:</strong> Notes, titles, tags, and knowledge blocks you create within the Service. This content is stored on our servers when you use cloud sync features.</li>
-                        <li><strong>Usage data:</strong> IP address, browser type and version, pages visited, time and date of access, and other diagnostic data collected automatically to maintain and improve the Service.</li>
-                        <li><strong>Local data:</strong> When used without an account (guest mode), your content is stored locally in your browser's storage (IndexedDB) and is not transmitted to our servers.</li>
+                        <li><strong>Account:</strong> email address and password for sign-up and sign-in (handled by our authentication provider), account ID, sign-in session data, a display name made from the part of your email before "@", and the garden theme setting of a signed-in account with its update time.</li>
+                        <li><strong>Cloud content:</strong> notes, titles, tags, gardens (plots) and their structure that you save to the cloud, with each note's position and time and, where applicable, the author ID, tool ID and source.</li>
+                        <li><strong>Collaboration:</strong> invitation email address, garden and invitation identifiers, related account IDs, role, creation and expiry time and membership status, plus edit-lock records for simultaneous editing. The garden owner can see members' email addresses, display names and roles; an invited account can see the garden name and the inviter's display name; members can see the content of gardens shared with them.</li>
+                        <li><strong>AI connections:</strong> when you create a connection token, its full value is shown once and is used to authenticate requests. We store a SHA-256 hash of it, its first 12 characters for identification, the issuing account, garden and token IDs, the connection name, tool identifier, permissions and related dates. Reads and changes through a token, and token issuing, revoking and deleting by a signed-in account, are logged (time, action, related account, connection and request identifiers and some changed values; new logs mask note titles, bodies, tags and search terms). Deleting a token in the app blocks it from authenticating; the record, marked as deleted, stays in the database. We also keep a history of bundle plantings and, for retrying structure commands, their results, which may contain a copy of notes.</li>
+                        <li><strong>Usage events (guests included):</strong> a browser visitor ID, a tab session ID and, where applicable, a task-flow ID; which features were used, counts and durations; export format, sample viewed, movement input method, the date of your first visit, the first and current channel and approved campaign tag you came from, and, if you turned on autosave, save diagnostics. These events do not include note content or email addresses, and the app currently does not attach your account ID to them.</li>
+                        <li><strong>Error diagnostics:</strong> the production app may send Sentry the error type, stack trace, the page path (without query or fragment), browser information and a limited activity trail, plus session data for stability measurement (session ID, time, status, error count). In error events, the original error and exception messages are masked, and the request body, cookies and query and the email and IP fields of the user object are removed; session data for stability measurement is sent separately. When your browser connects to Sentry, Sentry can receive the connection IP address.</li>
+                        <li><strong>Connection data:</strong> on Vercel, the server uses your IP address in an in-memory counter of the server instance to limit API requests before authentication; after authentication, request counts and window start times per account, token and garden are recorded in the database, without IP addresses. The hosting provider may process access information and execution logs.</li>
+                        <li><strong>Fonts and external addresses:</strong> when a 3D note needs a fallback font, your browser requests character-range indexes and font files from the jsDelivr CDN (the note text itself stays in your browser). When you open an external image or link contained in a note, your browser connects to that address directly and that site can receive your IP address and the requested address.</li>
+                    </ul>
+                    <p>In guest mode (no account), the gardens and notes you create are stored in this browser. Using the app online, even in guest mode, involves the requests needed to provide the app; usage events, error diagnostics and fallback-font requests may also occur under the conditions described above.</p>
+
+                    <h2>2. How We Use Information</h2>
+                    <ul>
+                        <li>To provide the Service: sign-in, saving and syncing gardens, collaboration and AI connections</li>
+                        <li>To keep the Service secure: preventing abuse, investigating security incidents and problems</li>
+                        <li>To fix errors and improve the Service with usage events and error diagnostics</li>
+                        <li>To answer your requests and tell you about important changes</li>
+                    </ul>
+                    <p>We do not sell personal information, show advertising, or use your content to train AI models.</p>
+
+                    <h2>3. AI Services You Use</h2>
+                    <p>The Service does not send your content to any AI provider by itself. Content you copy into an AI service yourself, or that a connected client (a supported MCP client such as Claude) receives from a garden, is processed by that service under its own terms and privacy policy. A connected client can read or change data only in the garden set on its token, within the permissions granted to it. The garden owner and authorised administrators can revoke a token in the app at any time; a revoked token can no longer be used.</p>
+
+                    <h2>4. Service Providers and Transfers Abroad</h2>
+                    <p>The following providers process information when you use the related features. Transfers use encrypted connections.</p>
+                    <ul>
+                        <li><a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase</a> (Supabase Inc.) — authentication, database, real-time collaboration and authentication emails. Data: account, cloud content, collaboration, AI connection records, usage events and request counts. Location: India (AWS Mumbai region). Retention: see section 5.</li>
+                        <li><a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Vercel</a> (Vercel Inc.) — hosting and running the app and its API. Data: requests passing through the app including IP address, and execution logs. Location: United States and Vercel's global network. Retention: per Vercel's policy.</li>
+                        <li><a href="https://sentry.io/privacy/" target="_blank" rel="noopener noreferrer">Sentry</a> (Functional Software, Inc.) — error monitoring. Data: error diagnostics and session data described above, connection IP. Location: United States. Retention: up to 90 days.</li>
+                        <li><a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net" target="_blank" rel="noopener noreferrer">jsDelivr</a> — font delivery. Data: IP address, requested character-range indexes, font metadata and font files (font selection and note rendering happen in your browser). Location: global CDN.</li>
                     </ul>
 
-                    <h2>2. How We Use Your Information</h2>
+                    <h2>5. Retention and Deletion</h2>
                     <ul>
-                        <li>To provide, operate, and maintain the Service</li>
-                        <li>To authenticate your identity and manage your account</li>
-                        <li>To store and sync your content across devices when cloud features are enabled</li>
-                        <li>To monitor and analyze usage to improve the Service</li>
-                        <li>To respond to your support requests</li>
-                        <li>To notify you of material changes to the Service or this policy</li>
+                        <li>Account and cloud content: while your account is active. The app does not yet have an account deletion button; ask at the address below and we will delete your account and cloud data from our active systems within 30 days.</li>
+                        <li>Deleting a garden in the app's garden list removes this browser's copy. When a garden itself is deleted from the cloud database, its invitations, connection tokens and API audit logs are deleted with it.</li>
+                        <li>Invitations: expire 14 days after they are sent; expired items may appear in the owner's list and are cleaned up when a new invitation is sent in the same garden or the garden is deleted.</li>
+                        <li>Structure command results kept for retries: successful results are cleaned up once they are more than 30 days old and a later structure command in the same garden is successfully committed; records confirmed as "not applied" are excluded from this cleanup.</li>
+                        <li>Usage events: deleted after 2 years at most. When an account's profile record is actually deleted, events that referenced it lose that reference; visitor, session and task IDs may remain.</li>
+                        <li>Error diagnostics: up to 90 days.</li>
                     </ul>
 
-                    <h2>3. Third-Party Services</h2>
-                    <p>We use the following third-party services to operate the Service. Each has its own privacy policy:</p>
-                    <ul>
-                        <li><a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase</a> — Authentication and database hosting. Your account credentials and synced content are stored on Supabase's infrastructure.</li>
-                        <li><a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Vercel</a> — Web application hosting and content delivery.</li>
-                    </ul>
-                    <p>For users of any associated mobile applications, the relevant app store platform (Apple App Store or Google Play Store) may also collect data in accordance with their respective privacy policies.</p>
+                    <h2>6. Browser Storage and Cookies</h2>
+                    <p>We do not use advertising or cross-site tracking cookies. The app uses IndexedDB, local storage, session storage and first-party cookies for language and display theme (up to 365 days). If you choose so when signing in, the browser remembers your email address. Each account has its own storage space on the device. The menu item "Sign out and remove my data from this device" removes the signed-in account's data from this browser; to also remove the app's shared settings and a remembered email address, clear the site data for app.mindseeder.io in your browser. The language choice on this policy and the terms pages is stored in the website's local storage.</p>
 
-                    <h2>4. Data Storage and Security</h2>
-                    <p>Your data is stored on Supabase's servers. Access to your content is protected by Row-Level Security (RLS) policies, ensuring that only you can read or modify your own data. We implement reasonable technical and organizational measures to protect your information, but no method of transmission over the internet is 100% secure.</p>
+                    <h2>7. Your Rights</h2>
+                    <p>You can ask to access, correct, delete or stop the processing of your personal information. From the menu you can export the notes with a title or body in the currently open garden as Markdown, JSON or PDF (planted sample notes are included if you choose that option). Contact <a href="mailto:support@mindseeder.io">support@mindseeder.io</a>; we answer within 10 days.</p>
 
-                    <h2>5. Data Retention</h2>
-                    <p>We retain your account data and synced content for as long as your account remains active. If you delete your account or request deletion of your data, we will remove your information from our active systems within 30 days. Local data stored in your browser is managed by your browser and can be cleared at any time.</p>
+                    <h2>8. Security</h2>
+                    <p>Cloud access from the browser is limited by garden ownership and member permissions enforced in the database. Server functions and tokens you issue are used only for their designated processing. Connection tokens are stored as a hash plus their first 12 characters, and traffic is encrypted. No method of transmission or storage is completely secure.</p>
 
-                    <h2>6. Your Rights</h2>
-                    <p>You have the right to:</p>
-                    <ul>
-                        <li>Access the personal data we hold about you</li>
-                        <li>Request correction of inaccurate data</li>
-                        <li>Request deletion of your account and associated data</li>
-                        <li>Export your content at any time using the built-in export features</li>
-                    </ul>
-                    <p>To exercise these rights, please contact us at <a href="mailto:support@mindseeder.io">support@mindseeder.io</a>.</p>
+                    <h2>9. Children</h2>
+                    <p>The Service is not intended for children under 14. If it appears that personal information of a child under 14 has been collected, contact us; once confirmed, we will delete it without delay.</p>
 
-                    <h2>7. Children's Privacy</h2>
-                    <p>The Service is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe we have inadvertently collected such information, please contact us immediately.</p>
+                    <h2>10. Privacy Officer and Contact</h2>
+                    <p>Privacy officer: Hyoweon Kim — <a href="mailto:support@mindseeder.io">support@mindseeder.io</a></p>
 
-                    <h2>8. Governing Law</h2>
-                    <p>This Privacy Policy is governed by the laws of <strong>Western Australia, Australia</strong>. Any disputes shall be subject to the exclusive jurisdiction of the courts of Perth, Western Australia.</p>
+                    <h2>11. Governing Law</h2>
+                    <p>This policy is governed by the laws of Western Australia, Australia, without limiting any rights you have under the privacy laws of the country where you live.</p>
 
-                    <h2>9. Changes to This Policy</h2>
-                    <p>We may update this Privacy Policy from time to time. We will notify you of significant changes by updating the effective date at the top of this page. Continued use of the Service after changes constitutes your acceptance of the updated policy.</p>
-
-                    <h2>10. Contact</h2>
-                    <p>For privacy-related inquiries, please contact: <a href="mailto:support@mindseeder.io">support@mindseeder.io</a></p>
+                    <h2>12. Changes</h2>
+                    <p>We will announce changes on this page and update the effective date at least 7 days before they take effect (30 days for changes unfavourable to you).</p>
                 `
             },
             ko: {
                 title: "개인정보처리방침",
-                effective: "시행일: 2026년 3월 9일",
+                effective: "시행일: 2026년 12월 5일 (이전 판: 2026년 3월 9일)",
                 backLink: "← 홈으로 돌아가기",
                 termsLink: "이용약관",
                 body: `
-                    <p>본 개인정보처리방침은 <strong>김효원</strong>("서비스 제공자")이 상업적 서비스로 운영하는 <strong>mindseeder</strong> 웹 애플리케이션 및 관련 모바일 애플리케이션(통칭 "서비스")에 적용됩니다. 서비스를 이용함으로써 본 방침에 기술된 정보 수집 및 이용에 동의하는 것으로 간주됩니다.</p>
+                    <p>이 개인정보처리방침은 <strong>mindseeder</strong>(웹앱 app.mindseeder.io와 홈페이지, 이하 "서비스")가 개인정보를 어떻게 다루는지 설명합니다. 서비스는 <strong>김효원</strong>(이하 "운영자")이 운영하며, 지금은 무료 베타입니다.</p>
 
-                    <h2>1. 수집하는 정보</h2>
-                    <p>다음 범주의 정보를 수집합니다:</p>
+                    <h2>1. 처리하는 정보</h2>
                     <ul>
-                        <li><strong>계정 정보:</strong> 회원가입 시 제공하는 이메일 주소</li>
-                        <li><strong>사용자 콘텐츠:</strong> 서비스 내에서 생성하는 노트, 제목, 태그 및 지식 블록. 클라우드 동기화 기능 사용 시 서버에 저장됩니다.</li>
-                        <li><strong>이용 정보:</strong> IP 주소, 브라우저 종류 및 버전, 방문 페이지, 접속 일시 등 서비스 유지 및 개선을 위해 자동 수집되는 진단 데이터</li>
-                        <li><strong>로컬 데이터:</strong> 비회원(게스트) 모드 사용 시, 콘텐츠는 사용자의 브라우저 저장소(IndexedDB)에만 저장되며 서버에 전송되지 않습니다.</li>
+                        <li><strong>계정:</strong> 가입·로그인을 위한 이메일 주소와 비밀번호(인증 서비스가 처리), 계정 ID, 로그인 세션 정보, 이메일의 '@' 앞부분으로 만든 표시 이름, 로그인 계정의 정원 테마 설정과 갱신 시각</li>
+                        <li><strong>클라우드 콘텐츠:</strong> 클라우드에 저장한 노트·제목·태그·정원(플롯)과 그 구조, 그리고 노트마다 좌표·시각과 해당하는 경우 작성자 ID·도구 ID·출처</li>
+                        <li><strong>공동 작업:</strong> 초대 이메일, 정원·초대 식별자, 관련 계정 ID, 역할, 생성·만료 시각과 멤버십 상태, 동시 편집을 위한 편집 잠금 기록. 정원 소유자는 멤버의 이메일·표시 이름·역할을, 초대받은 계정은 정원 이름과 보낸 사람의 표시 이름을, 멤버는 공유받은 정원의 내용을 볼 수 있습니다.</li>
+                        <li><strong>AI 연결:</strong> 연결 토큰을 만들면 전체 값은 한 번만 보여 주고 요청 인증에 씁니다. 저장하는 것은 토큰의 SHA-256 해시, 식별용 앞 12자, 발급 계정·정원·토큰 ID, 연결 이름, 도구 식별자, 권한과 관련 시각입니다. 토큰을 통한 조회·변경과, 로그인 계정의 토큰 발급·폐기·삭제는 기록됩니다(시각, 작업 종류, 관련 계정·연결·요청 식별자와 일부 변경 값 — 새 기록은 노트 제목·본문·태그·검색어를 가립니다). 앱에서 토큰을 삭제하면 인증이 막히고, 삭제 표시가 붙은 기록은 데이터베이스에 남습니다. 묶음 식재 이력과, 구조 명령을 다시 시도할 때 쓰는 결과도 저장하며 이 결과에는 노트 사본이 들어 있을 수 있습니다.</li>
+                        <li><strong>사용 기록(게스트 포함):</strong> 브라우저 방문자 ID, 탭 세션 ID, 해당하는 경우 작업 흐름 ID, 쓴 기능과 건수·소요 시간, 내보내기 형식, 연 샘플, 이동 입력 방식, 첫 방문 날짜, 처음·지금 들어온 채널과 승인된 캠페인 표시, 자동 저장을 켠 경우 저장 진단 정보. 노트 내용과 이메일 주소는 담지 않으며, 지금 앱은 이 기록에 계정 ID를 붙이지 않습니다.</li>
+                        <li><strong>오류 진단:</strong> 운영 앱은 Sentry에 오류 종류, 스택, 발생 경로(쿼리·해시 제외), 브라우저 정보, 제한된 활동 기록과 안정성 측정을 위한 세션 정보(세션 ID·시각·상태·오류 수)를 보낼 수 있습니다. 오류 이벤트에서는 오류·예외 문구 원문을 가리고, 요청 본문·쿠키·쿼리와 사용자 정보의 이메일·IP 항목을 지웁니다. 안정성 측정용 세션 정보는 따로 전송될 수 있습니다. 브라우저가 Sentry에 직접 접속하므로 Sentry는 접속 IP를 받을 수 있습니다.</li>
+                        <li><strong>접속 정보:</strong> Vercel 환경에서는 인증 전 API 요청을 제한하려고 IP 주소를 서버 인스턴스의 메모리 집계에 씁니다. 인증 뒤에는 계정·토큰·정원별 요청 횟수와 집계 시작 시각을 IP 없이 데이터베이스에 기록합니다. 호스팅 서비스는 접속 정보와 실행 로그를 처리할 수 있습니다.</li>
+                        <li><strong>글꼴과 외부 주소:</strong> 3D 노트에 대체 글꼴이 필요하면 브라우저가 jsDelivr CDN에 글자 범위 색인과 글꼴 파일을 요청합니다(노트 문장은 브라우저 안에서만 처리). 노트 속 외부 이미지·링크를 직접 열면 브라우저가 그 주소에 접속하며, 그 사이트는 IP 주소와 요청한 주소를 받을 수 있습니다.</li>
+                    </ul>
+                    <p>계정 없이 쓰는 게스트 모드에서 만든 정원과 노트는 이 브라우저에 저장합니다. 게스트도 온라인으로 앱을 쓰면 앱 제공에 필요한 요청이 생기며, 사용 기록 전송·오류 진단·대체 글꼴 요청은 위에 적은 각 조건에서 생길 수 있습니다.</p>
+
+                    <h2>2. 이용 목적</h2>
+                    <ul>
+                        <li>서비스 제공: 로그인, 정원 저장·동기화, 공동 작업, AI 연결</li>
+                        <li>보안: 남용 방지, 보안 사고와 문제 조사</li>
+                        <li>사용 기록·오류 진단을 이용한 오류 수정과 서비스 개선</li>
+                        <li>문의 응답과 중요한 변경 안내</li>
+                    </ul>
+                    <p>개인정보를 판매하지 않고, 광고를 하지 않으며, 이용자 콘텐츠를 AI 학습에 쓰지 않습니다.</p>
+
+                    <h2>3. 이용자가 쓰는 AI 서비스</h2>
+                    <p>서비스는 스스로 이용자 콘텐츠를 AI 회사에 보내지 않습니다. 이용자가 직접 AI 서비스에 붙여 넣은 내용과, 연결한 클라이언트(Claude 등 지원되는 MCP 클라이언트)가 정원에서 받은 자료는 그 서비스의 약관과 개인정보처리방침에 따라 처리됩니다. 연결된 클라이언트는 토큰에 지정된 정원의 자료를 허용된 권한 범위 안에서만 읽거나 바꿀 수 있습니다. 정원 소유자와 권한 있는 관리자는 앱에서 언제든 토큰을 폐기할 수 있고, 폐기한 토큰은 더 쓸 수 없습니다.</p>
+
+                    <h2>4. 처리 위탁과 국외 이전</h2>
+                    <p>아래 업체가 관련 기능을 쓸 때 정보를 처리합니다. 전송은 암호화된 연결로 합니다.</p>
+                    <ul>
+                        <li><a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase</a>(Supabase Inc.) — 인증, 데이터베이스, 실시간 공동 작업, 인증 메일 발송. 항목: 계정, 클라우드 콘텐츠, 공동 작업, AI 연결 기록, 사용 기록, 요청 횟수. 위치: 인도(AWS 뭄바이 리전). 보유: 5항.</li>
+                        <li><a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Vercel</a>(Vercel Inc.) — 앱과 API 호스팅·실행. 항목: 앱을 거치는 요청(IP 주소 포함), 실행 로그. 위치: 미국 및 Vercel 전 세계 네트워크. 보유: Vercel 방침에 따름.</li>
+                        <li><a href="https://sentry.io/privacy/" target="_blank" rel="noopener noreferrer">Sentry</a>(Functional Software, Inc.) — 오류 감시. 항목: 위의 오류 진단·세션 정보, 접속 IP. 위치: 미국. 보유: 최대 90일.</li>
+                        <li><a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net" target="_blank" rel="noopener noreferrer">jsDelivr</a> — 글꼴 전송. 항목: IP 주소, 요청한 글자 범위 색인·글꼴 메타데이터·글꼴 파일(글꼴 선택과 노트 표시는 브라우저에서 처리). 위치: 전 세계 CDN.</li>
                     </ul>
 
-                    <h2>2. 정보 이용 목적</h2>
+                    <h2>5. 보유 기간과 삭제</h2>
                     <ul>
-                        <li>서비스 제공, 운영 및 유지</li>
-                        <li>사용자 인증 및 계정 관리</li>
-                        <li>클라우드 기능 활성화 시 기기 간 콘텐츠 저장 및 동기화</li>
-                        <li>서비스 개선을 위한 이용 현황 분석</li>
-                        <li>고객 지원 요청에 대한 응대</li>
-                        <li>서비스 또는 본 방침의 중요 변경 사항 안내</li>
+                        <li>계정·클라우드 콘텐츠: 계정을 쓰는 동안. 앱에는 아직 계정 삭제 버튼이 없습니다. 아래 주소로 요청하시면 30일 이내에 계정과 클라우드 자료를 운영 시스템에서 지웁니다.</li>
+                        <li>앱의 정원 목록에서 정원을 지우면 이 브라우저의 사본이 지워집니다. 클라우드 데이터베이스에서 정원 자체가 지워지면 그 정원의 초대·연결 토큰·API 감사 기록도 함께 지워집니다.</li>
+                        <li>초대: 보낸 지 14일 뒤 만료. 만료된 항목은 소유자 목록에 보일 수 있으며, 같은 정원에서 새 초대를 보내거나 정원을 지울 때 정리</li>
+                        <li>구조 명령 재시도용 결과: 성공 결과는 기록된 지 30일이 지난 뒤 같은 정원에서 후속 구조 명령이 성공적으로 확정될 때 정리('적용 안 됨'으로 확정된 기록은 이 정리에서 제외)</li>
+                        <li>사용 기록: 최대 2년 뒤 삭제. 계정 프로필 기록이 실제로 지워지면 그 계정을 가리키던 연결은 끊기고, 방문자·세션·작업 ID는 남을 수 있습니다.</li>
+                        <li>오류 진단: 최대 90일</li>
                     </ul>
 
-                    <h2>3. 제3자 서비스</h2>
-                    <p>서비스 운영을 위해 다음 제3자 서비스를 이용합니다. 각 서비스는 자체 개인정보처리방침을 가집니다:</p>
-                    <ul>
-                        <li><a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase</a> — 인증 및 데이터베이스 호스팅. 계정 정보와 동기화된 콘텐츠가 저장됩니다.</li>
-                        <li><a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Vercel</a> — 웹 애플리케이션 호스팅 및 콘텐츠 전송</li>
-                    </ul>
-                    <p>관련 모바일 애플리케이션 이용 시, Apple App Store 또는 Google Play Store 등 앱 마켓 플랫폼도 각자의 개인정보처리방침에 따라 데이터를 수집할 수 있습니다.</p>
+                    <h2>6. 브라우저 저장소와 쿠키</h2>
+                    <p>광고·사이트 간 추적 쿠키를 쓰지 않습니다. 앱은 IndexedDB, 로컬·세션 저장소와 언어·화면 테마를 위한 자사 쿠키(최대 365일)를 씁니다. 로그인할 때 고르면 브라우저가 이메일 주소를 기억합니다. 계정마다 기기 안의 저장 공간을 나눕니다. 메뉴의 '로그아웃하고 이 기기의 내 자료 지우기'는 로그인한 계정의 자료를 이 브라우저에서 지웁니다. 앱의 공용 설정과 기억한 이메일까지 지우려면 브라우저에서 app.mindseeder.io의 사이트 데이터를 지우세요. 방침·약관 페이지의 언어 선택은 홈페이지의 로컬 저장소에 저장됩니다.</p>
 
-                    <h2>4. 데이터 저장 및 보안</h2>
-                    <p>데이터는 Supabase 서버에 저장됩니다. 콘텐츠 접근은 행 수준 보안(RLS) 정책으로 보호되어 본인만 자신의 데이터를 조회 및 수정할 수 있습니다. 합리적인 기술적·관리적 보호조치를 시행하고 있으나, 인터넷을 통한 데이터 전송의 완전한 보안을 보장할 수는 없습니다.</p>
+                    <h2>7. 이용자의 권리</h2>
+                    <p>개인정보의 열람·정정·삭제·처리 정지를 요청할 수 있습니다. 지금 열린 정원에서 제목이나 본문이 있는 노트는 메뉴에서 Markdown·JSON·PDF로 내보낼 수 있습니다(심은 샘플 노트는 포함 옵션을 고르면 함께). <a href="mailto:support@mindseeder.io">support@mindseeder.io</a>로 요청하시면 10일 안에 답합니다.</p>
 
-                    <h2>5. 데이터 보유 기간</h2>
-                    <p>계정이 활성 상태인 동안 계정 정보 및 동기화된 콘텐츠를 보유합니다. 계정 삭제 또는 데이터 삭제를 요청하시면 30일 이내에 활성 시스템에서 정보를 삭제합니다. 브라우저에 저장된 로컬 데이터는 브라우저에서 직접 삭제하실 수 있습니다.</p>
+                    <h2>8. 안전성 확보 조치</h2>
+                    <p>브라우저에서의 클라우드 접근은 데이터베이스가 정원 소유권과 멤버 권한에 따라 제한합니다. 서버 기능과 이용자가 발급한 토큰은 정해진 처리에만 씁니다. 연결 토큰은 해시와 앞 12자만 저장하고 전송은 암호화합니다. 다만 어떤 전송·저장 방식도 완전히 안전하지는 않습니다.</p>
 
-                    <h2>6. 이용자 권리</h2>
-                    <p>이용자는 다음 권리를 가집니다:</p>
-                    <ul>
-                        <li>보유 중인 개인정보 열람 요청</li>
-                        <li>부정확한 정보의 정정 요청</li>
-                        <li>계정 및 관련 데이터 삭제 요청</li>
-                        <li>내장된 내보내기 기능을 통한 콘텐츠 언제든지 내보내기</li>
-                    </ul>
-                    <p>권리 행사를 원하시면 <a href="mailto:support@mindseeder.io">support@mindseeder.io</a>로 연락해 주세요.</p>
+                    <h2>9. 아동</h2>
+                    <p>서비스는 만 14세 미만을 대상으로 하지 않습니다. 만 14세 미만 아동의 개인정보가 수집된 것으로 보이면 연락해 주세요. 확인되면 지체 없이 삭제합니다.</p>
 
-                    <h2>7. 아동 개인정보 보호</h2>
-                    <p>서비스는 만 14세 미만 아동을 대상으로 하지 않습니다. 만 14세 미만 아동의 개인정보를 의도치 않게 수집한 경우, 즉시 연락해 주시면 필요한 조치를 취하겠습니다.</p>
+                    <h2>10. 개인정보 보호책임자·문의</h2>
+                    <p>개인정보 보호책임자: 김효원 — <a href="mailto:support@mindseeder.io">support@mindseeder.io</a></p>
 
-                    <h2>8. 준거법</h2>
-                    <p>본 개인정보처리방침은 <strong>오스트레일리아 서호주</strong> 법률의 적용을 받습니다. 분쟁 발생 시 서호주 퍼스 소재 법원의 전속 관할에 따릅니다.</p>
+                    <h2>11. 준거법</h2>
+                    <p>이 방침은 오스트레일리아 서호주 법률을 따릅니다. 다만 이용자가 사는 나라의 개인정보 보호 법률이 보장하는 권리는 제한하지 않습니다.</p>
 
-                    <h2>9. 방침 변경</h2>
-                    <p>본 방침은 수시로 업데이트될 수 있습니다. 중요한 변경 사항은 페이지 상단의 시행일을 업데이트하여 공지합니다. 변경 후 서비스를 계속 이용하면 업데이트된 방침에 동의한 것으로 간주됩니다.</p>
-
-                    <h2>10. 문의</h2>
-                    <p>개인정보 관련 문의는 <a href="mailto:support@mindseeder.io">support@mindseeder.io</a>로 연락해 주세요.</p>
+                    <h2>12. 방침 변경</h2>
+                    <p>변경은 시행 최소 7일 전(이용자에게 불리한 변경은 최소 30일 전)에 이 페이지에 알리고 시행일을 고칩니다.</p>
                 `
             }
         };
@@ -267,13 +287,16 @@
             });
             document.getElementById('doc-content').innerHTML = t.body;
             document.documentElement.lang = lang;
-            localStorage.setItem('ms_lang', lang);
+            try { localStorage.setItem('ms_lang', lang); } catch (e) { /* 저장소를 못 쓰는 브라우저 */ }
             document.getElementById('btn-en').classList.toggle('active', lang === 'en');
             document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
         }
 
-        const saved = localStorage.getItem('ms_lang');
-        const auto = saved || (navigator.language && navigator.language.startsWith('ko') ? 'ko' : 'en');
+        // 앱의 링크는 ?lang=ko|en 으로 언어를 정해 연다(12/04) — 그다음 저장한 언어, 그다음 브라우저 언어
+        const requested = new URLSearchParams(location.search).get('lang');
+        let saved = null;
+        try { saved = localStorage.getItem('ms_lang'); } catch (e) { /* 저장소를 못 쓰는 브라우저 */ }
+        const auto = (requested === 'ko' || requested === 'en') ? requested : (saved || (navigator.language && navigator.language.startsWith('ko') ? 'ko' : 'en'));
         setLang(auto);
     </script>
 </body>
