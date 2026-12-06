@@ -207,7 +207,7 @@
   "f3_p": "A leaf marks a dropped alternative, a flower a tentative conclusion, a fruit an adopted one. You choose what to export.",
   "f3_alt": "A note open in mindseeder with its seven stage buttons, Soil to Fruit, Fruit selected",
   "f4_t": "Harvests conclusions from a plot",
-  "f4_p": "In Craft, press H on a keyboard or choose ‘Harvest mode’ in the menu on a phone. Collect nearby flowers and fruit in the basket and export them together.",
+  "f4_p": "In Craft, press H on a keyboard or tap the ‘Harvest mode’ button on a phone. Collect nearby flowers and fruit in the basket and export them together.",
   "f4_alt": "The harvest basket with two fruit notes and the ‘Export document (MD)’ and ‘PDF’ buttons",
   "why_label": "Example plot",
   "why": "The meeting proposed sharing. The usability test showed people getting stuck on their first save. Comparing the two led to one decision: <strong>fix saving first</strong>.",
