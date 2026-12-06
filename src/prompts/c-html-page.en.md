@@ -1,7 +1,7 @@
 The [Harvest document] below is Markdown exported from mindseeder. Using only its content, build a single self-contained HTML page. Give it to me as a downloadable .html file; if you cannot create files, give the full code in one code block.
 
 ## Page structure
-1. Header: a title based on the garden name
+1. Header: a title based on the plot name
 2. Conclusion: the chosen conclusions from the fruit/flower notes, in a highlighted box
 3. Evidence: a subheading and body per note, with the source note's title next to each subheading
 4. Risks and counter-evidence, next steps: only what the notes say. If a section has nothing, show "Nothing recorded in the notes"

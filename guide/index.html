@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#f7f8f9">
 <meta name="site-kind" content="software">
 <meta name="page-type" content="software">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Make a deck, memo or web page from your notes with your AI", "description": "Turn a mindseeder harvest document (Markdown) into a PowerPoint deck, a PDF or Word decision memo, a report or a single HTML page with ChatGPT, Claude or Gemini. Free paths, steps and copy-ready requests.", "inLanguage": "en", "url": "https://mindseeder.io/guide/", "step": [{"@type": "HowToStep", "position": 1, "name": "Get the Markdown from mindseeder", "text": "In harvest mode (H on a keyboard, the menu on a phone), put the conclusions you chose in the basket and press Export document (MD). Open the file and copy all of it."}, {"@type": "HowToStep", "position": 2, "name": "Pick a service for the format you need", "text": "Both Gemini and Claude can make every format below on a free account. ChatGPT makes PDF and Word for free in canvas; its Slides need Pro or above. Perplexity's file creation is paid only."}, {"@type": "HowToStep", "position": 3, "name": "Paste a request, then the Markdown", "text": "Copy a request, paste it into a new chat, then paste your Markdown under it. Each request keeps numbers, quotes, minus signs and links exactly as written and adds nothing that is not in your notes."}, {"@type": "HowToStep", "position": 4, "name": "Check the file before you send it", "text": "Open the file and compare every number, quote and link with your notes. The requests ask the AI to report this, but read it yourself. Korean text in a generated PDF can show as boxes when the service has no Korean font. Ask it to use Noto Sans KR or Nanum Gothic, or export to Google Docs first and download the PDF from there. A PowerPoint file does not carry its fonts. In desktop PowerPoint turn on File, Options, Save, Embed fonts in the file before you share it. Content marked as a fictional example stays marked; keep it that way in anything you send."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Make a deck, memo or web page from your notes with your AI", "description": "Turn a mindseeder harvest document (Markdown) into a PowerPoint deck, a PDF or Word decision memo, a report or a single HTML page with ChatGPT, Claude or Gemini. Free paths, steps and copy-ready requests.", "inLanguage": "en", "url": "https://mindseeder.io/guide/", "step": [{"@type": "HowToStep", "position": 1, "name": "Get the Markdown from mindseeder", "text": "In Craft, press H on a keyboard or choose ‘Harvest mode’ in the menu on a phone. Put the conclusions you chose in the basket and select ‘Export document (MD)’. Open the file and copy all of it."}, {"@type": "HowToStep", "position": 2, "name": "Pick a service for the format you need", "text": "Both Gemini and Claude can make every format below on a free account. ChatGPT makes PDF and Word for free in canvas; its Slides need Pro or above. Perplexity's file creation is paid only."}, {"@type": "HowToStep", "position": 3, "name": "Paste a request, then the Markdown", "text": "Copy a request, paste it into a new chat, then paste your Markdown under it. Each request keeps numbers, quotes, minus signs and links exactly as written and adds nothing that is not in your notes."}, {"@type": "HowToStep", "position": 4, "name": "Check the file before you send it", "text": "Open the file and compare every number, quote and link with your notes. The requests ask the AI to report this, but read it yourself. Korean text in a generated PDF can show as boxes when the service has no Korean font. Ask it to use Noto Sans KR or Nanum Gothic, or export to Google Docs first and download the PDF from there. A PowerPoint file does not carry its fonts. In desktop PowerPoint turn on File, Options, Save, Embed fonts in the file before you share it. Content marked as a fictional example stays marked; keep it that way in anything you send."}]}</script>
 <link href="../assets/fonts/en.css" rel="stylesheet">
 <link rel="stylesheet" href="../assets/system.css">
 <style>
@@ -93,7 +93,7 @@ footer.guide-foot a { color: inherit; }
     <p class="checked">Service features checked on 18 November 2026. Plans and features change; check your own account.</p>
 
     <h2><span class="n" aria-hidden="true">1</span>Get the Markdown from mindseeder</h2>
-    <p>In harvest mode (H on a keyboard, the menu on a phone), put the conclusions you chose in the basket and press Export document (MD). Open the file and copy all of it.</p>
+    <p>In Craft, press H on a keyboard or choose ‘Harvest mode’ in the menu on a phone. Put the conclusions you chose in the basket and select ‘Export document (MD)’. Open the file and copy all of it.</p>
 
     <h2><span class="n" aria-hidden="true">2</span>Pick a service for the format you need</h2>
     <p>Both Gemini and Claude can make every format below on a free account. ChatGPT makes PDF and Word for free in canvas; its Slides need Pro or above. Perplexity&#x27;s file creation is paid only.</p>
@@ -116,7 +116,7 @@ footer.guide-foot a { color: inherit; }
       <pre id="a-decision-memo-text">The [Harvest document] below is Markdown exported from mindseeder. Using only its content, write a 1–2 page decision memo and give it to me as a downloadable PDF file. If you can also create a Word (.docx) file, include it.
 
 ## Structure (in this order)
-1. Title: a one-line title based on the garden name
+1. Title: a one-line title based on the plot name
 2. Conclusion: the chosen conclusions from the fruit/flower notes, first, in 2–4 sentences
 3. Evidence: the supporting points as a list, each ending with the source note&#x27;s title in parentheses
 4. Risks and counter-evidence: only concerns, objections and uncertainties written in the notes. If there are none, write &quot;No risks recorded in the notes&quot;
@@ -144,7 +144,7 @@ Finish with one line confirming that you compared the output against the origina
       <pre id="b-slide-deck-text">The [Harvest document] below is Markdown exported from mindseeder. Using only its content, build a 6–10 slide deck and give it to me as a downloadable PowerPoint (.pptx) file. If you work in Google Slides, make it openable in Google Slides.
 
 ## Slides
-1. Title slide: a title based on the garden name
+1. Title slide: a title based on the plot name
 2. Conclusion: the chosen conclusions from the fruit/flower notes, on one slide
 3. Evidence: 2–5 slides, one message per slide, no more than 3–5 bullets each
 4. Risks and counter-evidence: only what the notes say. If none, write &quot;No risks recorded in the notes&quot;
@@ -173,7 +173,7 @@ Finish with one line confirming that you compared the output against the origina
       <pre id="c-html-page-text">The [Harvest document] below is Markdown exported from mindseeder. Using only its content, build a single self-contained HTML page. Give it to me as a downloadable .html file; if you cannot create files, give the full code in one code block.
 
 ## Page structure
-1. Header: a title based on the garden name
+1. Header: a title based on the plot name
 2. Conclusion: the chosen conclusions from the fruit/flower notes, in a highlighted box
 3. Evidence: a subheading and body per note, with the source note&#x27;s title next to each subheading
 4. Risks and counter-evidence, next steps: only what the notes say. If a section has nothing, show &quot;Nothing recorded in the notes&quot;
@@ -204,7 +204,7 @@ Finish with one line confirming that you compared the output against the origina
       <pre id="d-report-pdf-text">The [Harvest document] below is Markdown exported from mindseeder. Using only its content, write a report with a table of contents and give it to me as a downloadable PDF file.
 
 ## Report structure
-1. Cover: a title based on the garden name. Add a date only if the notes contain one.
+1. Cover: a title based on the plot name. Add a date only if the notes contain one.
 2. Table of contents with page numbers, and PDF bookmarks with the same structure
 3. Summary: the chosen conclusions from the fruit/flower notes, in half a page or less
 4. Body: one chapter per conclusion, with the supporting note content in numbered sections (1.1, 1.2 …), each section ending with the source note&#x27;s title

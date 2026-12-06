@@ -1,7 +1,7 @@
 The [Harvest document] below is Markdown exported from mindseeder. Using only its content, write a report with a table of contents and give it to me as a downloadable PDF file.
 
 ## Report structure
-1. Cover: a title based on the garden name. Add a date only if the notes contain one.
+1. Cover: a title based on the plot name. Add a date only if the notes contain one.
 2. Table of contents with page numbers, and PDF bookmarks with the same structure
 3. Summary: the chosen conclusions from the fruit/flower notes, in half a page or less
 4. Body: one chapter per conclusion, with the supporting note content in numbered sections (1.1, 1.2 …), each section ending with the source note's title

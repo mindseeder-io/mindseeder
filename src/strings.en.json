@@ -10,13 +10,13 @@
   "og_title": "mindseeder: Stack your notes. Watch context take shape.",
   "og_image": "img/share-en.jpg",
   "nav_aria": "Main",
-  "nav_garden": "Garden",
+  "nav_garden": "Samples",
   "nav_document": "Document",
   "nav_ai": "AI chats",
   "nav_features": "Features",
   "nav_faq": "Questions",
   "menu_label": "Menu",
-  "mc1_t": "Explore a 3D garden in the app",
+  "mc1_t": "Explore samples",
   "mc1_l": "Walk among your notes, stacked as trees",
   "mc2_t": "About card view",
   "mc2_l": "The same notes as cards, tree by tree",
@@ -32,7 +32,7 @@
   "lead": "Each note is a 3D block. Step back and compare the shapes of two stacks side by side. You may spot a connection you missed when you looked at each stack on its own. Read the same notes as cards, choose your own conclusion and save it as Markdown. Free, no sign-up.",
   "hero_alt": "The mindseeder 3D garden: two stacked trees of coloured note blocks among sand-coloured terrain blocks, with a pink fruit block in front of them",
   "trees_h": "Notes from two sources, side by side",
-  "trees_p": "In this sample garden, a planning meeting and a usability test are two trees of five notes each. Office view, the app’s card view, lays them out side by side.",
+  "trees_p": "In this sample plot, a planning meeting and a usability test form two trees of five notes each. Office shows them side by side as cards.",
   "trees_link": "Read the conclusion",
   "trees_alt": "Office view in mindseeder: two tree cards, First planning meeting and Usability test retro, each listing five notes with their stage colours",
   "trees_f1t": "Stacked by source",
@@ -42,7 +42,7 @@
   "trees_f3t": "Grafts",
   "trees_f3": "A link between two trees, with the reason written down.",
   "doc_h": "From eleven notes to one decision",
-  "doc_p": "The sample garden holds 10 notes from two sources and 1 conclusion that joins them. Two conclusions went into the basket; this is the Markdown it exported.",
+  "doc_p": "The sample plot holds 10 notes from two sources and 1 conclusion that joins them. Two conclusions went into the basket to make this Markdown document.",
   "doc_link": "See how harvesting works",
   "doc_aria": "mindseeder notes list beside the exported harvest document",
   "win_crumb": "What goes into the next release?",
@@ -165,17 +165,17 @@
   "ai_h": "AI chats become notes",
   "ai_p": "Long chats end in a scroll you never reopen. One request has your AI turn the chat into a note bundle, which you review in mindseeder and plant.",
   "ai_s1t": "Copy the request",
-  "ai_s1": "In mindseeder, open Plant from the menu and select Copy request for AI.",
+  "ai_s1": "In the mindseeder menu, choose ‘Paste to create a set of notes’, then select ‘Copy request for AI’.",
   "ai_s2t": "Paste it into the chat",
   "ai_s2": "Paste it into the ChatGPT, Claude or Gemini conversation you want to organise. It replies with a note bundle.",
   "ai_s3t": "Bring the reply back",
-  "ai_s3": "Paste the reply into Plant, check how it was split, then plant it.",
-  "ai_mcp": "With a configured MCP client such as Claude Code, notes go straight into a signed-in garden.",
+  "ai_s3": "Paste the reply into the same window, check how it was split, then plant it.",
+  "ai_mcp": "Set up an MCP client such as Claude Code to plant notes directly in a private cloud plot that only you use.",
   "ai_diagram": "{\"layout\": \"hub\", \"alt\": \"Note bundles from ChatGPT, Claude, Gemini and Perplexity are pasted into mindseeder; Claude Code plants directly over MCP\", \"center\": {\"label\": \"mindseeder\", \"icon\": \"mindseeder\"}, \"spokes\": [{\"label\": \"ChatGPT \\u00b7 paste\", \"icon\": \"openai\"}, {\"label\": \"Claude \\u00b7 paste\", \"icon\": \"claude\"}, {\"label\": \"Gemini \\u00b7 paste\", \"icon\": \"gemini\"}, {\"label\": \"Perplexity \\u00b7 paste\", \"icon\": \"perplexity\"}, {\"label\": \"Claude Code \\u00b7 MCP\", \"icon\": \"claude-code\"}]}",
   "feat_h": "Plant, grow, harvest.",
   "feat_hm": "Notes are saved in this browser.",
   "f1_t": "Exports Markdown and backups",
-  "f1_p": "Take a harvest document or every note as Markdown, or the whole garden as a backup file you can restore.",
+  "f1_p": "Download a harvest document or all notes as Markdown, or save the whole plot as a backup file you can restore.",
   "f1_status": "4 files ready",
   "f1_reading": "Exporting {n} of {total}",
   "files": [
@@ -196,20 +196,20 @@
     ],
     [
       "json",
-      "Garden backup.json",
+      "Plot backup.json",
       "Backup"
     ]
   ],
   "f2_t": "Plants up to 100 items at once",
   "f2_p": "Paste a meeting, a reading list or a chat. Every paragraph or link becomes a note you can check first.",
-  "f2_alt": "The Plant material dialog listing four items to plant, each with a checkbox, a suggested stage and an edit button",
+  "f2_alt": "Four items ready to plant, each with a checkbox, a suggested stage and an edit button",
   "f3_t": "Marks each note with one of 7 stages",
   "f3_p": "A leaf marks a dropped alternative, a flower a tentative conclusion, a fruit an adopted one. You choose what to export.",
   "f3_alt": "A note open in mindseeder with its seven stage buttons, Soil to Fruit, Fruit selected",
-  "f4_t": "Harvests conclusions from the garden",
-  "f4_p": "Turn on harvest mode (H on a keyboard, the menu on a phone), pick flowers and fruit near you and export them together.",
-  "f4_alt": "The harvest basket with two fruit notes and the Export document (MD) and PDF buttons",
-  "why_label": "Example garden",
+  "f4_t": "Harvests conclusions from a plot",
+  "f4_p": "In Craft, press H on a keyboard or choose ‘Harvest mode’ in the menu on a phone. Collect nearby flowers and fruit in the basket and export them together.",
+  "f4_alt": "The harvest basket with two fruit notes and the ‘Export document (MD)’ and ‘PDF’ buttons",
+  "why_label": "Example plot",
   "why": "The meeting proposed sharing. The usability test showed people getting stuck on their first save. Comparing the two led to one decision: <strong>fix saving first</strong>.",
   "faq_h": "Questions about mindseeder",
   "faq_p": "Anything else: write to support.",
@@ -217,22 +217,22 @@
   "faq": [
     [
       "How do I turn a ChatGPT conversation into notes?",
-      "Open Plant from the menu, select Copy request for AI and paste it into your ChatGPT conversation. Paste the reply back into Plant, check it and plant it."
+      "Choose ‘Paste to create a set of notes’ from the menu, then select ‘Copy request for AI’. Paste the request into your ChatGPT conversation. Paste the reply back into the same mindseeder window, check it and plant it."
     ],
     [
       "How can I see a ChatGPT or Claude chat as notes together?",
-      "Plant the note bundle, then walk around its trees in the 3D garden or read them side by side as cards in Office view."
+      "Plant the note bundle, then walk around its trees in Craft or read the same notes side by side as cards in Office."
     ],
     [
       "Where are my notes saved?",
-      "In this browser, no account needed. Clearing browser data deletes them, so keep a copy with Download backup file in the menu and restore it with New garden from backup."
+      "Notes are saved in this browser, with no account needed. Clearing browser data deletes them, so use ‘Download plot backup’ under ‘Files’ in the menu. To restore, open ‘New plot’ from the menu and select ‘Create a plot from a backup’."
     ],
     [
-      "What can I export from a garden?",
-      "A harvest document or all notes as Markdown, all notes as JSON, and a backup file. PDF works too but can lose some symbols; Markdown keeps the text exact."
+      "What can I export from a plot?",
+      "A plot is a workspace where you can keep notes together and reopen them. Download a harvest document as Markdown, or choose Markdown or JSON under ‘Export all notes’. A backup file lets you restore the whole plot. PDF export can lose some symbols, so use Markdown to keep the text intact."
     ],
     [
-      "How is a garden different from Obsidian or Notion?",
+      "How is mindseeder different from Obsidian or Notion?",
       "They are better for writing and organising pages. mindseeder is for stacking material, comparing sources and choosing a conclusion, saved as a .md file."
     ]
   ],

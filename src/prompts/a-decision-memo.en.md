@@ -1,7 +1,7 @@
 The [Harvest document] below is Markdown exported from mindseeder. Using only its content, write a 1–2 page decision memo and give it to me as a downloadable PDF file. If you can also create a Word (.docx) file, include it.
 
 ## Structure (in this order)
-1. Title: a one-line title based on the garden name
+1. Title: a one-line title based on the plot name
 2. Conclusion: the chosen conclusions from the fruit/flower notes, first, in 2–4 sentences
 3. Evidence: the supporting points as a list, each ending with the source note's title in parentheses
 4. Risks and counter-evidence: only concerns, objections and uncertainties written in the notes. If there are none, write "No risks recorded in the notes"

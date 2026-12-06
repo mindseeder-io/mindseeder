@@ -16,7 +16,7 @@
   "checked": "Service features checked on 18 November 2026. Plans and features change; check your own account.",
   "cta": "Start with my notes",
   "s1_h": "Get the Markdown from mindseeder",
-  "s1": "In harvest mode (H on a keyboard, the menu on a phone), put the conclusions you chose in the basket and press Export document (MD). Open the file and copy all of it.",
+  "s1": "In Craft, press H on a keyboard or choose ‘Harvest mode’ in the menu on a phone. Put the conclusions you chose in the basket and select ‘Export document (MD)’. Open the file and copy all of it.",
   "s2_h": "Pick a service for the format you need",
   "s2": "Both Gemini and Claude can make every format below on a free account. ChatGPT makes PDF and Word for free in canvas; its Slides need Pro or above. Perplexity's file creation is paid only.",
   "table_caption": "Which service makes which file",
