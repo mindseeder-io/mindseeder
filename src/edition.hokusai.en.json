@@ -28,7 +28,7 @@
   "h1": "What catches your eye the second time you look at The Great Wave?",
   "lead": "Two woodblock prints from the same series by Katsushika Hokusai, dated around 1830–32. Decide where your eye went first in one, look at the other, then go back to the first.",
   "meta": "Images: The Metropolitan Museum of Art, public domain (CC0) · 19 November 2026 ·",
-  "notes_lang": "The garden's notes are in Korean.",
+  "notes_lang": "The notes open in the app's language (English on a first visit from this page).",
   "s1_h": "Look at one print first",
   "s1_intro": "Look before you read. Where your eye went in the first few seconds is where this piece starts.",
   "wave_alt": "Katsushika Hokusai, Under the Wave off Kanagawa: a huge wave rising on the left and curling to the right, three boats in the waves, a small mountain beyond the trough, a title cartouche at top left",
@@ -76,14 +76,14 @@
   "s4_h": "In the app, the two prints become two trees",
   "s4_p": "This piece is a shortened version of mindseeder's Hokusai Mindseeder read. The garden holds 19 notes: nine each in the trees ‘The Great Wave’ and ‘Two prints’, and one conclusion note floating above and between them that joins the two. The garden also includes explanations and objections omitted here, and the introductory note for each print links to its Met collection record. The garden's notes are in Korean.",
   "garden_alt": "The Hokusai Mindseeder read open in mindseeder's 3D view: two trees of stacked coloured note blocks with a pink conclusion note above and between them, and a guide card at bottom left with the first question and a five-step reading order (all in Korean)",
-  "garden_cap": "The Hokusai sample opened in the app's 3D view, one step back (captured 19 November 2026). When it opens, a guide card with the first question and the reading order comes up with it. The notes are in Korean.",
+  "garden_cap": "The Hokusai sample opened in the app's 3D view, one step back (captured 19 November 2026). When it opens, a guide card with the first question and the reading order comes up with it. The screenshot shows the Korean edition; the notes open in the app's language.",
   "do": [
     "Each of the guide card's five steps opens its note. The last step is the conclusion that joins the two trees.",
     "Step back to see both trees at once, or switch to Office view to read the same notes as cards side by side.",
     "Opening it makes your own copy on this device. Edit the notes, or add one note of your own about what you saw."
   ],
   "open_p": "Move between the two trees yourself.",
-  "open_sub": "No account needed. On a first visit, choose ‘Start on this device without an account’, then ‘Open’ in the sample window. The notes are in Korean.",
+  "open_sub": "No account needed. On a first visit, choose ‘Start on this device without an account’, then ‘Open sample’ under Hokusai in the sample window. The notes open in the app's language.",
   "open_cta": "Open this garden in the app",
   "sources_h": "Sources",
   "sources": [
